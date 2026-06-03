@@ -1,0 +1,11 @@
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\bin\Debug\net8.0\TechNova.Core.deps.json
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\bin\Debug\net8.0\TechNova.Core.dll
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\bin\Debug\net8.0\TechNova.Core.pdb
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\TechNova.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\TechNova.Core.AssemblyInfoInputs.cache
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\TechNova.Core.AssemblyInfo.cs
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\TechNova.Core.csproj.CoreCompileInputs.cache
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\TechNova.Core.dll
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\refint\TechNova.Core.dll
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\TechNova.Core.pdb
+C:\Users\emers\Downloads\TechNovaFull\TechNovaFull\src\TechNova.Core\obj\Debug\net8.0\ref\TechNova.Core.dll
